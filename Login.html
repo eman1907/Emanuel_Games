@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmanuelGames</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            /* horizontal */
+            align-items: center;
+            /* vertical */
+            min-height: 100vh;
+        }
+
+        .caixa {
+            width: 350px;
+            height: 250px;
+            background-color: wheat;
+            border: 3px double black;
+        }
+
+        .msg {
+            font-size: 20px;
+            text-align: center;
+            padding: 20px;
+        }
+
+        p {
+            text-align: center;
+            padding: 5px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="caixa">
+        <p class="msg">Bem-Vindo ao Emanuel Games! Digite suas informações para entrar e começar a jogar</p>
+        <form action="#" method="post" autocomplete="off">
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+            </p>
+            <p>
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha">
+            </p>
+            <p class="botoes">
+                <button type="submit">Entrar</button>
+                <button type="reset">Resetar</button>
+            </p>
+        </form>
+        <p><a href="#">Esqueceu sua senha?</a></p>
+    </div>
+</body>
+
+</html>
